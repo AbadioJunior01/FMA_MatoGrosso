@@ -1,0 +1,17 @@
+
+RESULTADOS ESTATÍSTICOS — FMA+ E FOCOS DE CALOR EM MATO GROSSO, 2020
+
+Foram analisados 47,708 focos de calor registrados em Mato Grosso no ano de 2020.
+
+A maior parte dos focos ocorreu em áreas e dias classificados como de perigo muito alto pela FMA+.
+A classe Muito alto concentrou 38,615 focos, correspondendo a 80.94% do total.
+Quando consideradas conjuntamente as classes Alto e Muito alto, foram registrados 40,261 focos, equivalentes a 84.39% do total.
+
+A taxa de focos na classe Muito alto foi de 1977.73 focos por 100 mil células/dias.
+Na regressão binomial negativa, a classe Muito alto apresentou razão de taxas de 14.90, com intervalo de confiança de 6.09 a 36.46.
+Isso indica que, controlando o efeito mensal, áreas e dias classificados como Muito alto apresentaram taxa esperada de focos aproximadamente 14.90 vezes maior que áreas e dias classificados como Nulo.
+
+A correlação de Spearman geral entre FMA+ e número de focos por célula/dia foi positiva, porém fraca, com rho = 0.0504.
+Esse resultado deve ser interpretado considerando a grande quantidade de células/dias sem ocorrência de focos de calor.
+
+A regressão binomial negativa mostrou-se mais adequada que a regressão de Poisson, pois corrigiu o problema de superdispersão identificado no modelo inicial.

@@ -1,0 +1,53 @@
+DIAGNÓSTICO INICIAL DOS FOCOS DE CALOR
+============================================================
+
+Quantidade de linhas e colunas:
+(70560, 9)
+
+Colunas encontradas:
+- id_bdq
+- foco_id
+- lat
+- lon
+- data_pas
+- pais
+- estado
+- municipio
+- bioma
+
+Tipos das colunas:
+id_bdq         int64
+foco_id       object
+lat          float64
+lon          float64
+data_pas      object
+pais          object
+estado        object
+municipio     object
+bioma         object
+dtype: object
+
+
+Valores ausentes por coluna:
+id_bdq       0
+foco_id      0
+lat          0
+lon          0
+data_pas     0
+pais         0
+estado       0
+municipio    0
+bioma        0
+dtype: int64
+
+
+Primeiras 5 linhas:
+    id_bdq                               foco_id     lat  ...       estado          municipio     bioma
+0  9989394  8542eee5-5aba-11e8-911c-28924ad12c5c -13.205  ...  MATO GROSSO            SAPEZAL   Cerrado
+1  9989393  8542eee4-5aba-11e8-911c-28924ad12c5c -12.371  ...  MATO GROSSO            SORRISO   Cerrado
+2  9989391  8542eee3-5aba-11e8-911c-28924ad12c5c -10.831  ...  MATO GROSSO            LUCIARA   Cerrado
+3  9989390  8542eee2-5aba-11e8-911c-28924ad12c5c -11.928  ...  MATO GROSSO  PORTO DOS GAÚCHOS  Amazônia
+4  9989388  8542eee0-5aba-11e8-911c-28924ad12c5c -12.271  ...  MATO GROSSO        FELIZ NATAL  Amazônia
+
+[5 rows x 9 columns]
+

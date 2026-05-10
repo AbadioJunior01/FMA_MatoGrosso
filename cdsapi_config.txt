@@ -1,0 +1,2 @@
+url: https://cds.climate.copernicus.eu/api
+key: 35b07464-a42c-4599-914b-4b688f00e5af
